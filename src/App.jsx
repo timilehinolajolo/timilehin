@@ -38,46 +38,39 @@ const MyPortfolio = () => {
     { label: 'Medium', url: 'https://medium.com/@timilehinolajolo' }
   ];
 
-  const researchAndProjects = [
-    {
-      year: '2026',
-      title: 'Soil Moisture Prediction & ML-Informed Irrigation Scheduling for Smallholder Farms',
-      authors: 'Olajolo, T. T.',
-      venue: 'Federal University of Agriculture, Abeokuta (FUNAAB)',
-      summary:
-        'Developed Linear Regression and Random Forest models using local FUNAAB environmental measurements (temperature, relative humidity, rainfall, and sampling depth) to predict soil moisture and support precision irrigation.',
-      links: [
-        { label: 'Code', url: 'https://github.com/timilehinolajolo/soil-moisture-ml' }
-      ]
-    },
-    {
-      year: '2026',
-      title: 'Interface Design, Explanations, and User Trust in AI-Generated Recommendations',
-      authors: 'Olajolo, T. T., & Collaborator',
-      venue: 'Undergraduate HCI Research Project',
-      summary:
-        'Investigating how frontend interface patterns and explanation structures influence users’ ability to audit, question, and calibrate trust in AI recommendations.',
-      links: []
-    },
-    {
-      year: '2026',
-      title: 'SAP S/4HANA Maintenance Workflow Automation',
-      authors: 'Olajolo, T. T.',
-      venue: 'Seven-Up Bottling Company, Ikeja (Industrial Placement)',
-      summary:
-        'Built custom VBA scripts using the SAP GUI Scripting API to automate repetitive maintenance planning and logging workflows across plant utility and production line operations.',
-      links: []
-    },
-    {
-      year: '2025',
-      title: 'Mini Rice Rotary Dryer Model',
-      authors: 'Olajolo, T. T. (Team Leader), et al.',
-      venue: 'Department of Agricultural & Bioresources Engineering, FUNAAB',
-      summary:
-        'Led a 10-person team to design and fabricate a continuous-flow prototype superheated steam dryer for paddy rice with a gravity-feed hopper and custom steam generation.',
-      links: []
-    }
-  ];
+const researchAndProjects = [
+  {
+    year: '2026',
+    title: 'Soil Moisture Prediction & ML-Informed Irrigation Scheduling for Smallholder Farms',
+    authors: 'Olajolo, T. T.',
+    venue: 'Federal University of Agriculture, Abeokuta (FUNAAB)',
+    summary:
+      'Developed Linear Regression and Random Forest models using local FUNAAB environmental measurements (temperature, relative humidity, rainfall, and sampling depth) to predict soil moisture and support precision irrigation.',
+    links: [
+      { label: 'Code', url: 'https://github.com/timilehinolajolo/soil-moisture-ml' }
+    ]
+  },
+  {
+    year: '2026',
+    title: 'From Maintenance Automation to Intelligent Decision Support',
+    authors: 'Olajolo, T. T.',
+    venue: 'Industrial Data Analysis & Applied Machine Learning Research',
+    summary:
+      'Exploring how industrial maintenance records, including SAP work orders, downtime reports, and technical completion data, can be transformed into structured datasets for intelligent maintenance analysis and decision support. Building on maintenance workflow automation experience at Seven-Up Bottling Company.',
+    links: [
+      { label: 'GitHub', url: 'https://github.com/timilehinolajolo/intelligent-maintenance-research' }
+    ]
+  },
+  {
+    year: '2026',
+    title: 'Interface Design, Explanations, and User Trust in AI-Generated Recommendations',
+    authors: 'Olajolo, T. T., & et al',
+    venue: 'Undergraduate HCI Research Project',
+    summary:
+      'Investigating how frontend interface patterns and explanation structures influence users’ ability to audit, question, and calibrate trust in AI recommendations.',
+    links: []
+  },
+];
 
   const experienceData = [
     {
