@@ -32,7 +32,7 @@ const MyPortfolio = () => {
 
   const headerLinks = [
     { label: 'Email', url: 'mailto:timilehin.olajolo@gmail.com' },
-    { label: 'CV', url: '#' },
+    { label: 'CV', url: 'https://drive.google.com/file/d/1KEUW3vgVRnYvXLmRwFbYuaHNTHCQKUiz/view?usp=sharing' },
     { label: 'GitHub', url: 'https://github.com/timilehinolajolo' },
     { label: 'LinkedIn', url: 'https://linkedin.com/in/timilehinolajolo' },
     { label: 'Medium', url: 'https://medium.com/@timilehinolajolo' }
@@ -326,7 +326,7 @@ const MyPortfolio = () => {
                   {/* Bio Paragraphs */}
                   <div className="space-y-4 text-[16px] leading-[1.75] text-neutral-800 text-justify">
                     <p>
-                      I am Taiwo Timilehin Olajolo, a final-year Engineering student at the
+                      I am Taiwo Timilehin Olajolo, an Engineering undergraduate at the
                       Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria, where I
                       also serve as Class Representative. Previously, I completed a 6-month
                       industrial placement at Seven-Up Bottling Company, Ikeja, working across
