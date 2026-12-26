@@ -111,7 +111,10 @@ const newsByYear = {
     {
       date: 'Nov 2026',
       text: 'Accepted as a speaker at PyCon Namibia 2027 (Windhoek, Namibia) to present "Rooted in Data: Applying Machine Learning to Soil and Water Conservation," with a full travel grant.',
-      link: 'https://pretalx.com/pycon-namibia-2027/talk/review/AL7SEXN87ZBA8S7MCCTMCQJDA7KLFUEC'
+      link: {
+        label: 'View',
+        url: 'https://pretalx.com/pycon-namibia-2027/talk/review/AL7SEXN87ZBA8S7MCCTMCQJDA7KLFUEC'
+      }
     },
     {
       date: 'Oct 2026',
