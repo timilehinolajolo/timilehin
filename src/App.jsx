@@ -105,7 +105,7 @@ const newsByYear = {
   '2026': [
     {
       date: 'Dec 2026',
-      text: 'Invited as a proposal reviewer for PyCon DE & PyData 2027.',
+      text: 'Invited and Selected as a proposal reviewer for PyCon DE & PyData 2027.',
       link: null
     },
     {
@@ -124,7 +124,10 @@ const newsByYear = {
     {
       date: 'Oct 2026',
       text: 'Selected as Frontend Lead for Google Developer Groups (GDG) on Campus, FUNAAB—co-leading technical workshops and projects for a 2,000+ student community.',
-      link: null
+      link: {
+        label: 'View',
+        url: 'https://gdg.community.dev/gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria/'
+      }
     },
     {
       date: 'Oct 2026',
@@ -133,7 +136,7 @@ const newsByYear = {
     },
     {
       date: 'Sep 2026',
-      text: 'Spoke at the NIAESB Orientation Conference, FUNAAB on "Becoming Tech-Savvy: Beyond the Classroom."',
+      text: 'Spoke at the NIAESB Orientation Conference, FUNAAB on "Becoming Tech-Savvy: Engineering Beyond the Classroom."',
       link: {
         label: 'View',
         url: 'https://drive.google.com/file/d/1AzbqdTLdK60VbBIfm7ymhUkh9WPbdKpl/view'
@@ -141,17 +144,12 @@ const newsByYear = {
     },
     {
       date: 'Sep 2026',
-      text: 'Completed my 6-month industrial placement at Seven-Up Bottling Company, Ikeja, rotating across maintenance planning, utilities, and automated production lines, and defended my technical report.',
+      text: 'Completed my 6-month Summer industrial Internship at Seven-Up Bottling Company, Ikeja, rotating across maintenance planning, utilities, and automated production lines, and defended my technical report.',
       link: null
     },
     {
       date: 'Aug 2026',
       text: 'Selected as a travel grant recipient for PyCon Africa 2026.',
-      link: null
-    },
-    {
-      date: 'Aug 2026',
-      text: 'Moderated "The Career Catalyst: The Early Starter Blueprint" panel for the Students’ Union Government, FUNAAB.',
       link: null
     },
     {
@@ -177,14 +175,14 @@ const newsByYear = {
     },
     {
       date: 'Apr 2026',
-      text: 'Selected as a Microsoft Student Ambassador (MSA), hosting technical advocacy events and JavaScript workshops at FUNAAB.',
+      text: 'Selected as a Microsoft Student Ambassador (MSA), hosting technical advocacy events, including JavaScript and Python workshops at FUNAAB.',
       link: null
     }
   ],
   '2025': [
     {
       date: 'Sep 2025',
-      text: 'Spoke at the NIAESB Orientation Conference, FUNAAB on "Engineering Beyond the Classroom."',
+      text: 'Spoke at the NIAESB Orientation Conference, FUNAAB on "Engineering Beyond the Classroom; Building a Tech Skill for the Future."',
       link: null
     },
     {
